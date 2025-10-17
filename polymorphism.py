@@ -1,0 +1,6 @@
+my_String = "hello"
+print(len(my_String))
+my_list=[1,2,3,4]
+print(len (my_list))
+my_dict={"a":1,"b":2}
+print(len(my_dict))
